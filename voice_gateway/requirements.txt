@@ -1,0 +1,13 @@
+# ===== 语音网关（Python 3.10+，Windows 实测环境）=====
+openai>=1.30          # DeepSeek API 客户端（LLM 对话 + tool use）
+sherpa-onnx>=1.13     # 本地 ASR（x_asr zipformer-transducer 定稿引擎）
+numpy
+scipy                 # 重采样
+httpx                 # LLM 客户端单独设连接超时用
+pypinyin              # 误听矫正：拼音同音对撞
+sounddevice           # 仅 9 语音仿真器.py 需要（PC 麦克风/喇叭）
+
+# ===== 可选：Qwen3-TTS 神经语音（GPU 加速，显存 ≥6GB）=====
+# 没有这两项时网关自动退回 sherpa-onnx Matcha/Melo 本地引擎，功能不受影响。
+# faster-qwen3-tts
+# torch --index-url https://download.pytorch.org/whl/cu121

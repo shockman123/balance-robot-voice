@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# 密钥与私人数据（绝不上传）
+.env
+memories.json
+memory_store.json
+
+# 模型目录（体积大，按 README 提示单独下载）
+sherpa-onnx-*/
+vits-melo-tts-*/
+qwen3*/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
