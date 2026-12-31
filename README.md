@@ -2,6 +2,8 @@
 
 ![小绵羊轮足机器人](docs/img/robot.png)
 
+[▶ 点这里看演示视频](docs/img/demo.mp4)（`docs/img/demo.mp4`，约 20MB）
+
 一台能自己站、自己走、还陪你聊天的桌面轮足机器人。
 ESP32-S3 双轮自平衡 + 伸缩腿舵机 + TFT 表情眼 + 离线语音识别 + LLM（DeepSeek）对话。
 
